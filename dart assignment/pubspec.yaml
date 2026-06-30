@@ -1,0 +1,11 @@
+name: dart_assignment
+description: A collection of 36 Dart assignment tasks.
+publish_to: 'none'
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  intl: ^0.18.1
+  path: ^1.8.3
+  qr: ^3.0.1
